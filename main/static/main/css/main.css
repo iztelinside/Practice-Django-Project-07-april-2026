@@ -1,0 +1,67 @@
+/*h1,h2,p{*/
+/*    background-color: #006b1b;*/
+/*}*/
+body{
+    background-color: #130a0a;
+}
+aside{
+    background-color: #1b1b1b;
+    width: 20%;
+    padding: 30px;
+    height: 100vh;
+    color: white;
+    border-right: 5px solid #4d4d4d;
+    float: left;
+
+}
+
+.img{
+    width: 80px;
+    margin: 10px;
+    background-color: #6b0000;
+    border-radius: 45%;
+
+}
+.logo{
+    font-size: 40px;
+    margin-left: 10px;
+    font-weight: bold;
+    position: relative;
+    top: 10px;
+    color: #4ac1f7;
+}
+aside h3{
+    margin-top: 50px;
+    font-size: 28px;
+}
+
+aside ul{
+    list-style: none;
+}
+aside ul li{
+    color: #fff6f6;
+    display: block;
+    margin-top: 15px;
+    transition: transform .6s ease;
+}
+aside ul li:hover, aside ul a:hover{
+    color: #4ac1f7;
+    text-decoration: none;
+    transform: scale(1.05);
+}
+main .features{
+    background-color: #ffffff;
+    float: left;
+    color: #2c0000;
+    margin-top: 50px;
+    text-align: center;
+    width: 75%;
+}
+main .features h1{
+    font-size: 40px;
+}
+main .features p{
+    max-width: 350px;
+    margin: 20px auto;
+
+}
